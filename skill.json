@@ -3,24 +3,29 @@
     "apis": {
       "custom": {
         "endpoint": {
-          "uri": "arn:aws:lambda:us-east-1:401134294112:function:c147f335-b637-4c7d-a3fa-9e6ed9a5df37:Release_0"
+          "uri": "amzn1.ask.skill.b6f766d4-28c8-4fcf-a6d8-ab48b4e88fb0"
         },
         "interfaces": [],
         "locales": {},
         "regions": {
+          "default": {
+            "endpoint": {
+              "uri": "arn:aws:lambda:us-west-2:985539753433:function:b6f766d4-28c8-4fcf-a6d8-ab48b4e88fb0:Release_0"
+            }
+          },
           "NA": {
             "endpoint": {
-              "uri": "arn:aws:lambda:us-east-1:401134294112:function:c147f335-b637-4c7d-a3fa-9e6ed9a5df37:Release_0"
+              "uri": "arn:aws:lambda:us-east-1:985539753433:function:b6f766d4-28c8-4fcf-a6d8-ab48b4e88fb0:Release_0"
             }
           },
           "EU": {
             "endpoint": {
-              "uri": "arn:aws:lambda:eu-west-1:401134294112:function:c147f335-b637-4c7d-a3fa-9e6ed9a5df37:Release_0"
+              "uri": "arn:aws:lambda:eu-west-1:985539753433:function:b6f766d4-28c8-4fcf-a6d8-ab48b4e88fb0:Release_0"
             }
           },
           "FE": {
             "endpoint": {
-              "uri": "arn:aws:lambda:us-west-2:401134294112:function:c147f335-b637-4c7d-a3fa-9e6ed9a5df37:Release_0"
+              "uri": "arn:aws:lambda:us-west-2:985539753433:function:b6f766d4-28c8-4fcf-a6d8-ab48b4e88fb0:Release_0"
             }
           }
         }
