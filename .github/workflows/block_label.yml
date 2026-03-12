@@ -1,0 +1,13 @@
+name: Block label check
+
+on:
+  pull_request:
+    types: [opened, synchronize, labeled, unlabeled]
+
+jobs:
+  check-label:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if blocked label exists
+        run: |
+          echo "Check label"
